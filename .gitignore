@@ -1,0 +1,14 @@
+# 运行时状态：含你真实屏蔽过的账号，永远不要提交
+blocked.json
+last-run.json
+
+# 诊断产物（如果你自己加了探针）
+probe-*.json
+probe-*.png
+visibility.json
+diagnose-*.json
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
